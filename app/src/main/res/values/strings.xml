@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LoveLog</string>
+    <string name="tile_label">LoveLog 开始计时</string>
+</resources>
